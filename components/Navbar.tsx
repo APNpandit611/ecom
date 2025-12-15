@@ -11,13 +11,17 @@ const Navbar = () => {
                 <Dropdown />
             </div>
 
-            {/* Logo centered on small screens */}
-            <div className="absolute left-50 md:ml-5 transform -translate-x-1/2 md:static">
+            {/* Logo centered on small screens
+            <div className="absolute left-80 md:ml-5 transform -translate-x-1/2 md:static">
+                KODU
+            </div> */}
+            <div className="flex md:static">
                 KODU
             </div>
 
+
             {/* Desktop menu */}
-            <div className="hidden md:flex md:flex-row md: gap-4">
+            <div className="hidden md:flex md:flex-row md:gap-4">
                 <Link href="/" className="">
                     Shop
                 </Link>
